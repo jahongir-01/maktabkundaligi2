@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Maktab Kundaligi</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Ikonkalar -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-bosh" viewBox="0 0 24 24">
+      <path d="M3 10L12 3L21 10V21H15V14H9V21H3V10Z" />
+    </symbol>
+    <symbol id="i-jadval" viewBox="0 0 24 24">
+      <path d="M4 10H20M8 3V7M16 3V7M4 5H20V21H4V5Z" />
+    </symbol>
+    <symbol id="i-baholar" viewBox="0 0 24 24">
+      <path d="M8 8H16M8 12H16M8 16H12M4 3H20V21H4V3Z" />
+    </symbol>
+    <symbol id="i-xabar" viewBox="0 0 24 24">
+      <path d="M3 5L12 12L21 5M3 4H21V18H8L3 22V4Z" />
+    </symbol>
+    <symbol id="i-admin" viewBox="0 0 24 24">
+      <path d="M12 3L20 6V12C20 16.5 16.5 20 12 21C7.5 20 4 16.5 4 12V6L12 3ZM9 12L11 14L15 10" />
+    </symbol>
+    <symbol id="i-chiqish" viewBox="0 0 24 24">
+      <path d="M9 21H5V3H9M16 17L21 12L16 7M21 12H9" />
+    </symbol>
+    <symbol id="i-bino" viewBox="0 0 24 24">
+      <path d="M3 21H21M5 21V9L12 4L19 9V21M9 21V14H15V21" />
+    </symbol>
+    <symbol id="i-kitob" viewBox="0 0 24 24">
+      <path
+        d="M12 21C14.6667 19 17.6667 18.6667 21 20V4C17.6667 2.66667 14.6667 3 12 5C9.33333 3 6.33333 2.66667 3 4V20C6.33333 18.6667 9.33333 19 12 21ZM12 5V21" />
+    </symbol>
+    <symbol id="i-check" viewBox="0 0 24 24">
+      <path d="M4 12L9 17L20 6" />
+    </symbol>
+    <symbol id="i-odam" viewBox="0 0 24 24">
+      <path
+        d="M4 22V20C4 16.7 7.6 14 12 14C16.4 14 20 16.7 20 20V22M12 3C9.8 3 8 4.8 8 7C8 9.2 9.8 11 12 11C14.2 11 16 9.2 16 7C16 4.8 14.2 3 12 3Z" />
+    </symbol>
+  </svg>
+
+  <!-- =================== LANDING =================== -->
+  <div class="landing" id="landing">
+    <header class="top">
+      <div class="container">
+        <a class="logo" href="#bosh"><i></i>Maktab Kundaligi</a>
+        <nav>
+          <a href="#haqida">Tizim haqida</a>
+          <a href="#imkoniyatlar">Tizim imkoniyatlari</a>
+          <a href="#fikrlar">Fikrlar</a>
+          <a href="#aloqa">Aloqa</a>
+        </nav>
+        <a class="btn btn-primary" href="#kirish">Kirish</a>
+      </div>
+    </header>
+
+    <section class="hero container" id="haqida">
+      <h1><em>Maktab Kundaligi</em> — maktab jarayonlarini boshqarish axborot tizimi</h1>
+      <p>Ushbu tizim “Dars jadvali”, “Baholar”, “Davomat” va “Ma’muriy boshqaruv” bo‘limlarini o‘z ichiga olgan.</p>
+      <div class="btns">
+        <a class="btn btn-primary" href="#kirish">Kirish</a>
+        <a class="btn btn-outline" href="#jadval"><svg class="ic">
+            <use href="#i-check" />
+          </svg>Namunani ko‘rish</a>
+      </div>
+    </section>
+
+    <div class="preview container" aria-hidden="true">
+      <div class="mock">
+        <div class="side"><b>Maktab Kundaligi</b><span class="on">Dars
+            jadvali</span><span>Baholar</span><span>Davomat</span><span>Xabarlar</span><span>Tizim</span></div>
+        <div class="main">
+          <h4>Dars jadvali</h4>
+          <p>1-chorak dars jadvali</p>
+          <div class="bars">
+            <div class="c1">Matematika</div>
+            <div class="c2">Ona tili</div>
+            <div class="c3">Ingliz tili</div>
+            <div class="c1">Fizika</div>
+            <div class="c2">Tarix</div>
+          </div>
+        </div>
+        <div class="chat"><b>Eng so‘nggi xabarlar</b>
+          <div class="bubble">Yangi chorak boshlandi. Jadvalni tekshirib chiqing.</div>
+          <div class="bubble me">Tushunarli, rahmat!</div>
+        </div>
+      </div>
+    </div>
+
+    <section class="section" id="imkoniyatlar">
+      <div class="container">
+        <h2>Maktab jarayonlarini<br>boshqarish axborot tizimi</h2>
+        <p class="lead">Maktab ma’muriyati, o‘qituvchi, o‘quvchi va ota-ona tomonidan bajariladigan ishlar:</p>
+        <div class="features">
+          <ul class="steps" id="steps">
+            <li class="on">
+              <h3><svg class="ic">
+                  <use href="#i-bino" />
+                </svg>Ma’muriy boshqaruv</h3>
+              <p>O‘qituvchi va o‘quvchilarni qo‘shish, ma’lumotlarini o‘zgartirish va parol bilan himoyalangan admin
+                paneli.</p>
+            </li>
+            <li>
+              <h3><svg class="ic">
+                  <use href="#i-kitob" />
+                </svg>O‘quv jarayoni</h3>
+              <p>Haftalik dars jadvali: fan, vaqt, xona va o‘qituvchi bir qarashda ko‘rinadi.</p>
+            </li>
+            <li>
+              <h3><svg class="ic">
+                  <use href="#i-baholar" />
+                </svg>Baholar</h3>
+              <p>Fanlar bo‘yicha baholar, chorak va yillik o‘rtacha natija hamda o‘zlashtirish dinamikasi.</p>
+            </li>
+            <li>
+              <h3><svg class="ic">
+                  <use href="#i-xabar" />
+                </svg>Xabarlar va e’lonlar</h3>
+              <p>Maktab e’lonlari va o‘qituvchi bilan yozishmalar bitta joyda.</p>
+            </li>
+          </ul>
+          <div class="shot">
+            <h4>O‘quvchi ma’lumotlari</h4>
+            <div class="who"><span class="avatar">J</span>
+              <div><b>Jahongir Jo‘raqulov</b><br><small style="color:#6b7280">7-“A” sinf · 27-maktab</small></div>
+            </div>
+            <dl>
+              <dt>O‘rtacha baho</dt>
+              <dd>4,6</dd>
+              <dt>Davomat</dt>
+              <dd>96%</dd>
+              <dt>Sinf rahbari</dt>
+              <dd>Dilnoza Rasulova</dd>
+              <dt>O‘quv yili</dt>
+              <dd>2025–2026</dd>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="fikrlar">
+      <div class="container">
+        <h2>Axborot tizimi yuzasidan<br>fikr va mulohazalar</h2>
+        <p class="lead">Maktab xodimlari, o‘quvchilar va ota-onalar tizim haqida shunday deyishi mumkin.</p>
+        <div class="reviews">
+          <article class="review">
+            <div class="stars">★★★★★</div>
+            <p>Oila a’zosi bilan bog‘lanish juda qulay bo‘ldi. Farzandimning baho va davomatini har kuni telefondan
+              ko‘raman, daftarni kutib o‘tirmayman.</p>
+            <footer>
+              <div><b>Namuna ota-ona</b><small>Ota-ona</small></div><span class="avatar">N</span>
+            </footer>
+          </article>
+          <article class="review">
+            <div class="stars">★★★★★</div>
+            <p>Jadval bir qarashda tushunarli: qaysi dars, qaysi xona, qaysi o‘qituvchi. Ranglar ham yordam beradi.</p>
+            <footer>
+              <div><b>Namuna o‘quvchi</b><small>7-sinf o‘quvchisi</small></div><span class="avatar">O</span>
+            </footer>
+          </article>
+          <article class="review">
+            <div class="stars">★★★★☆</div>
+            <p>Baholarni jurnalga qo‘lda yozish o‘rniga bitta joyga kiritaman. Vaqt tejaladi, xato kamayadi. Faqat har
+              safar parol so‘ralishi biroz noqulay.</p>
+            <footer>
+              <div><b>Namuna o‘qituvchi</b><small>Matematika o‘qituvchisi</small></div><span class="avatar">M</span>
+            </footer>
+          </article>
+          <article class="review">
+            <div class="stars">★★★★★</div>
+            <p>Admin paneli sodda: o‘qituvchi va o‘quvchini qo‘shish, o‘zgartirish bir necha bosish bilan bajariladi.
+            </p>
+            <footer>
+              <div><b>Namuna admin</b><small>Maktab ma’muriyati</small></div><span class="avatar">A</span>
+            </footer>
+          </article>
+          <article class="review">
+            <div class="stars">★★★★★</div>
+            <p>E’lonlar va xabarlar bir joyda bo‘lgani yaxshi. Muhim tadbirlarni endi o‘tkazib yubormaymiz.</p>
+            <footer>
+              <div><b>Namuna sinf rahbari</b><small>Sinf rahbari</small></div><span class="avatar">S</span>
+            </footer>
+          </article>
+        </div>
+        <p class="note-demo">Bu matnlar namuna (demo) sifatida yozilgan, haqiqiy fikrlar emas.</p>
+      </div>
+    </section>
+
+    <footer class="footer" id="aloqa">
+      <div class="container">
+        <div class="cols">
+          <div>
+            <h5>Maktab Kundaligi</h5><a href="#imkoniyatlar">Tizim imkoniyatlari</a><a href="#fikrlar">Fikrlar</a><a
+              href="#kirish">Kirish</a>
+          </div>
+          <div>
+            <h5>Yo‘riqnomalar</h5>
+            <span>O‘quvchilarga</span><span>Ota-onalarga</span><span>O‘qituvchilarga</span><span>Administratorlarga</span>
+          </div>
+          <div>
+            <h5>Aloqa</h5><span>+998 71 000 00 00</span><span>info@maktab.example</span><span>27-maktab, Toshkent
+              shahri</span>
+          </div>
+        </div>
+        <div class="bar">
+          <div class="socials"><span>T</span><span>I</span><span>F</span><span>Y</span></div>
+          <div>© 2025 Maktab Kundaligi</div>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- =================== KIRISH =================== -->
+  <div class="login" id="login" hidden>
+    <form class="login-box" id="login-form">
+      <a class="logo" href="#bosh"><i></i>Maktab Kundaligi</a>
+      <h1>Xush kelibsiz!</h1>
+      <p class="sub">Davom etish uchun hisobingizga kiring.</p>
+      <span class="label">Sizning rolingiz</span>
+      <div class="roles">
+        <label><input type="radio" name="rol" checked><span>O‘quvchi</span></label>
+        <label><input type="radio" name="rol"><span>Ota-ona</span></label>
+        <label><input type="radio" name="rol"><span>O‘qituvchi</span></label>
+        <label><input type="radio" name="rol"><span>Admin</span></label>
+      </div>
+      <label class="label" for="user">Login</label>
+      <input class="field" id="user" autocomplete="username" placeholder="jahongir.juraqulov" required>
+      <label class="label" for="pass">Parol</label>
+      <input class="field" id="pass" type="password" autocomplete="current-password" placeholder="••••••••" required>
+      <div class="remember"><label><input type="checkbox" checked> Eslab qolish</label><span>Parolni unutdim</span>
+      </div>
+      <button class="btn btn-primary" type="submit">Kirish</button>
+      <p class="back">Hisobga kira olmayapsizmi? Sinf rahbariga murojaat qiling.<br><a href="#bosh">← Bosh sahifaga
+          qaytish</a></p>
+    </form>
+  </div>
+
+  <!-- =================== DASHBOARD =================== -->
+  <div class="app" id="app" hidden>
+    <div class="shell" id="shell">
+      <nav class="sidebar">
+        <div class="brand">Maktab <small>Student</small></div>
+        <a class="nav" href="#panel" data-page="panel"><svg class="ic">
+            <use href="#i-bosh" />
+          </svg>Bosh sahifa</a>
+        <a class="nav" href="#jadval" data-page="jadval"><svg class="ic">
+            <use href="#i-jadval" />
+          </svg>Dars jadvali</a>
+        <a class="nav" href="#baholar" data-page="baholar"><svg class="ic">
+            <use href="#i-baholar" />
+          </svg>Baholar</a>
+        <a class="nav" href="#xabarlar" data-page="xabarlar"><svg class="ic">
+            <use href="#i-xabar" />
+          </svg>Xabarlar<span class="badge">1</span></a>
+        <a class="nav" href="#admin" data-page="admin"><svg class="ic">
+            <use href="#i-admin" />
+          </svg>Admin paneli</a>
+
+        <span class="grow"></span>
+        <a class="nav" href="#bosh"><svg class="ic">
+            <use href="#i-chiqish" />
+          </svg>Tizimdan chiqish</a>
+      </nav>
+
+      <main class="main">
+
+        <!-- Bosh sahifa -->
+        <div class="view" id="panel">
+          <h1>Xayrli tong, Jahongir!</h1>
+          <p class="sub">Bugun yangi bilimlar uchun ajoyib kun.</p>
+          <section class="banner"><b>Bilim — kelajakka qo‘yilgan qadam.</b><span>Chorshanba, 15-oktabr · Bugun 6 ta
+              darsingiz bor.</span></section>
+          <div class="stats">
+            <div class="card"><span>O‘rtacha baho</span><b>4,6</b><small>↑ 0,3 o‘tgan oyga nisbatan</small></div>
+            <div class="card"><span>Davomat</span><b>96%</b><small>Oxirgi 24 kundan 23 kun</small></div>
+            <div class="card"><span>Uyga vazifa</span><b>3 ta</b><small>Bugun topshirilishi kerak</small></div>
+          </div>
+          <div class="columns">
+            <div class="column">
+              <section class="card">
+                <h2>Bugungi darslar</h2>
+                <div class="table lessons" id="today-lessons"></div><a class="btn btn-soft btn-sm"
+                  style="align-self:flex-start" href="#jadval">To‘liq jadval</a>
+              </section>
+              <section class="card tasks">
+                <h2>Yaqin vazifalar</h2>
+                <p>Matematika · 124–128-misollar</p><span class="tag warn">Bugun, 18:00 gacha</span>
+                <p>Ingliz tili · “Mening maktabim” mavzusida matn</p>
+              </section>
+            </div>
+            <div class="column">
+              <section class="card">
+                <h2>Oktabr · 2025</h2>
+                <div class="calendar" id="calendar"></div>
+              </section>
+              <section class="card news">
+                <h2>Maktab hayoti</h2><span class="tag">Yangi e’lon</span>
+                <h3>21-oktabr — O‘zbek tili bayrami</h3>
+                <p>Tadbir 14:00 da faollar zalida bo‘lib o‘tadi.</p>
+              </section>
+            </div>
+          </div>
+          <section class="card">
+            <h2>So‘nggi baholar</h2>
+            <div class="table recent">
+              <div class="row head"><span>Fan</span><span>Sana</span><span>Baho</span><span>O‘qituvchi</span></div>
+              <div class="row"><span>Matematika</span><span>14-oktabr</span><span class="good">5</span><span>Dilnoza
+                  Rasulova</span></div>
+              <div class="row"><span>Ingliz tili</span><span>14-oktabr</span><span>4</span><span>Shahnoza Saidova</span>
+              </div>
+              <div class="row"><span>Fizika</span><span>13-oktabr</span><span class="good">5</span><span>Otabek
+                  Qodirov</span></div>
+            </div>
+          </section>
+        </div>
+
+        <!-- Dars jadvali -->
+        <div class="view" id="jadval">
+          <div>
+            <h1>Dars jadvali</h1>
+            <p class="sub">2025–2026 o‘quv yili · 7-“A” sinf · 13–18-oktabr</p>
+          </div>
+          <div class="tabs"><span
+              class="on">1-chorak</span><span>2-chorak</span><span>3-chorak</span><span>4-chorak</span></div>
+          <div class="tt" id="tt"></div>
+          <p class="note">Har bir dars 45 daqiqa · Katta tanaffus 11:30–11:40</p>
+        </div>
+
+        <!-- Baholar -->
+        <div class="view" id="baholar">
+          <div>
+            <h1>Baholar</h1>
+            <p class="sub">2025–2026 o‘quv yili / 1-chorak / 7-“A” sinf</p>
+          </div>
+          <div class="toolbar">
+            <select class="field" aria-label="Chorak">
+              <option>1-chorak</option>
+            </select>
+            <select class="field" aria-label="Fan" id="subject-filter">
+              <option value="">Barcha fanlar</option>
+            </select>
+          </div>
+          <div class="stats">
+            <div class="card"><span>O‘rtacha baho</span><b>4,6</b><small>↑ 0,3 o‘sish</small></div>
+            <div class="card"><span>A’lo baholar</span><b>18 ta</b><small>Jami baholarning 64%</small></div>
+            <div class="card"><span>O‘zlashtirish</span><b>100%</b><small>Barcha fanlar bo‘yicha</small></div>
+          </div>
+          <section class="card">
+            <h2>Fanlar bo‘yicha baholar</h2>
+            <div class="table marks" id="marks"></div>
+            <span class="legend">5 — a’lo · 4 — yaxshi · 3 — qoniqarli · 2 — qoniqarsiz</span>
+          </section>
+          <section class="card">
+            <h2>O‘qituvchi tavsiyasi</h2>
+            <p style="font-size:14px">Jahongir, matematikadagi natijalaringiz ajoyib! Fizikadan formulalarni yana bir
+              bor takrorlab chiqing.</p><small class="note">Dilnoza Rasulova · Sinf rahbari</small>
+          </section>
+        </div>
+
+        <!-- Xabarlar -->
+        <div class="view" id="xabarlar">
+          <div>
+            <h1>Xabarlar</h1>
+            <p class="sub">Eng so‘nggi xabarlar</p>
+          </div>
+          <section class="card chat" style="max-width:640px">
+            <div class="sender"><span class="avatar">D</span>
+              <div><b>Dilnoza Rasulova</b><small>Sinf rahbari</small></div>
+            </div>
+            <div class="msg"><strong>Yangi chorak.</strong>Aziz o‘quvchilar! 1-chorak yakunlari bo‘yicha baholar
+              kiritildi. Dars jadvali va uyga vazifalarni tekshirib chiqishingizni so‘rayman.<time>10:03</time></div>
+            <div class="msg me">Xo‘p bo‘ladi, rahmat!<time>12:06 ✓✓</time></div>
+          </section>
+        </div>
+
+        <!-- Admin paneli -->
+        <div class="view" id="admin">
+          <h1>Admin paneli</h1>
+          <form class="card password-box" id="password-form">
+            <h2>Parolni kiriting</h2>
+            <input class="field" type="password" id="password" placeholder="Parol" aria-label="Parol" required>
+            <p class="error" id="error" hidden>Parol noto‘g‘ri</p>
+            <button class="btn btn-blue" type="submit">Kirish</button>
+          </form>
+          <div class="view" id="panel-admin" hidden>
+            <section class="card">
+              <h2>O‘qituvchilar (<span id="teachers-count">0</span>)</h2>
+              <form class="add-form" id="teachers-form">
+                <input class="field" name="name" placeholder="Ism familiya" aria-label="Ism familiya" required>
+                <input class="field" name="info" placeholder="Fan" aria-label="Fan" required>
+                <button class="btn btn-blue" type="submit">Qo‘shish</button>
+                <button class="btn btn-soft" type="reset" hidden>Bekor qilish</button>
+              </form>
+              <div class="table people">
+                <div class="row head"><span>Ism familiya</span><span>Fan</span><span>Amallar</span></div>
+                <div id="teachers-list"></div>
+              </div>
+            </section>
+            <section class="card">
+              <h2>O‘quvchilar (<span id="students-count">0</span>)</h2>
+              <form class="add-form" id="students-form">
+                <input class="field" name="name" placeholder="Ism familiya" aria-label="Ism familiya" required>
+                <input class="field" name="info" placeholder="Sinf (masalan, 7-A)" aria-label="Sinf" required>
+                <button class="btn btn-blue" type="submit">Qo‘shish</button>
+                <button class="btn btn-soft" type="reset" hidden>Bekor qilish</button>
+              </form>
+              <div class="table people">
+                <div class="row head"><span>Ism familiya</span><span>Sinf</span><span>Amallar</span></div>
+                <div id="students-list"></div>
+              </div>
+            </section>
+          </div>
+        </div>
+
+      </main>
+
+      <aside class="aside" id="aside">
+        <h3>Eng so‘nggi xabarlar</h3>
+        <div class="chat">
+          <div class="sender"><span class="avatar">D</span>
+            <div><b>Dilnoza Rasulova</b><small>Sinf rahbari</small></div>
+          </div>
+          <div class="msg"><strong>Yangi chorak.</strong>Aziz o‘quvchilar! 1-chorak yakunlari bo‘yicha baholar
+            kiritildi. Jadvalni tekshirib chiqing.<time>10:03</time></div>
+          <div class="msg me">Xo‘p bo‘ladi, rahmat!<time>12:06 ✓✓</time></div>
+        </div>
+      </aside>
+    </div>
+  </div>
+
+  <script>
+    // ============ Ma'lumotlar (keyinchalik serverdan olinadi) ============
+    const START_HOUR = 8;
+    const LESSON_STARTS = ['08:00', '08:55', '09:50', '10:45', '11:40', '12:35'];
+    const TIMES = ['08:00–08:45', '08:55–09:40', '09:50–10:35', '10:45–11:30', '11:40–12:25', '12:35–13:20'];
+    const TEACHERS = {
+      'Matematika': 'Dilnoza Rasulova', 'Ona tili': 'Nodira Ahmedova', 'Ingliz tili': 'Shahnoza Saidova',
+      'O‘zbekiston tarixi': 'Anvar To‘xtayev', 'Fizika': 'Otabek Qodirov', 'Informatika': 'Jamshid Usmonov',
+    };
+    const COLOR = { 'Matematika': 'c1', 'Ona tili': 'c2', 'Ingliz tili': 'c3', 'O‘zbekiston tarixi': 'c2', 'Fizika': 'c1', 'Informatika': 'c3' };
+    const M = 'Matematika', O = 'Ona tili', I = 'Ingliz tili', T = 'O‘zbekiston tarixi', F = 'Fizika', N = 'Informatika';
+    const WEEK = [
+      ['Dushanba', 13, [M, O, I, T, F, N]], ['Seshanba', 14, [O, I, T, F, N, M]], ['Chorshanba', 15, [M, O, I, T, F, N]],
+      ['Payshanba', 16, [T, F, N, M, O, I]], ['Juma', 17, [F, N, M, O, I, T]], ['Shanba', 18, [N, M, O, I, T, F]],
+    ];
+    const TODAY = 15;
+    const MARKS = [
+      [M, [5, 4, 5, 5], '4,8', '4,8'], [O, [4, 5, 4, 4], '4,3', '4,3'], [I, [5, 4, 5, 5], '4,8', '4,8'],
+      [T, [4, 4, 4, 5], '4,3', '4,3'], [F, [4, 4, 5, 5], '4,5', '4,5'], [N, [5, 5, 5, 5], '5,0', '5,0'],
+    ];
+
+    const $ = (s) => document.querySelector(s);
+    const row = (cells, extra = '') => `<div class="row ${extra}">${cells.join('')}</div>`;
+    const cell = (v, c = '') => `<span class="${c}">${v}</span>`;
+
+    // ============ Bugungi darslar ============
+    $('#today-lessons').innerHTML =
+      row(['Fan', 'Vaqt', 'Xona'].map((h) => cell(h)), 'head') +
+      WEEK[2][2].slice(0, 4).map((s, i) => row([cell(s), cell(TIMES[i]), cell(204 + i)])).join('');
+
+    // ============ Kalendar ============
+    const MARKED = { 8: 'absent', 10: 'event', 14: 'past', 15: 'today' };
+    const days = ['', '', ...Array.from({ length: 31 }, (_, i) => i + 1), '', ''];
+    $('#calendar').innerHTML = ['Du', 'Se', 'Ch', 'Pa', 'Ju', 'Sh', 'Ya'].map((d) => `<b>${d}</b>`).join('') +
+      days.map((d) => `<span class="${MARKED[d] || ''}">${d}</span>`).join('');
+
+    // ============ Haftalik jadval (vaqt o'qi bilan) ============
+    const HOUR = 104; // px, CSS dagi --hour bilan bir xil
+    const minutes = (t) => { const [h, m] = t.split(':'); return h * 60 + +m; };
+    let tt = '<div class="corner"></div>' + WEEK.map(([name, date]) =>
+      `<div class="dayhead ${date === TODAY ? 'today' : ''}">Oktabr<strong>${date}</strong>${name}</div>`).join('');
+    tt += '<div class="times">' + Array.from({ length: 6 }, (_, i) =>
+      `<span style="top:${i * HOUR}px">${String(START_HOUR + i).padStart(2, '0')}:00</span>`).join('') + '</div>';
+    tt += WEEK.map(([, , subjects]) => '<div class="col">' + subjects.map((s, i) => {
+      const top = (minutes(LESSON_STARTS[i]) - START_HOUR * 60) / 60 * HOUR;
+      return `<div class="ev ${COLOR[s]}" style="top:${top}px;height:${HOUR * 0.75 - 2}px">
+    <small>${204 + i}-xona</small><b>${s}</b><small>${TIMES[i]}</small></div>`;
+    }).join('') + '</div>').join('');
+    $('#tt').innerHTML = tt;
+
+    // ============ Baholar ============
+    function renderMarks(filter = '') {
+      $('#marks').innerHTML = row(['Fan', '02.10', '06.10', '10.10', '14.10', 'Chorak', 'Yillik'].map((h) => cell(h)), 'head') +
+        MARKS.filter(([s]) => !filter || s === filter).map(([s, marks, q, y]) =>
+          row([cell(s), ...marks.map((m) => cell(m, m === 5 ? 'good' : '')), cell(q), cell(y)])).join('');
+    }
+    renderMarks();
+    MARKS.forEach(([s]) => $('#subject-filter').add(new Option(s)));
+    $('#subject-filter').addEventListener('change', (e) => renderMarks(e.target.value));
+
+    // ============ Landing: imkoniyatlar ro'yxati ============
+    document.querySelectorAll('#steps li').forEach((li) => li.addEventListener('click', () => {
+      document.querySelectorAll('#steps li').forEach((x) => x.classList.toggle('on', x === li));
+    }));
+
+    // ============ Admin paneli ============
+    const PASSWORD = 'admin123'; // xohlasangiz o'zgartiring
+    const START = {
+      teachers: Object.entries(TEACHERS).map(([info, name]) => ({ name, info })),
+      students: [{ name: 'Jahongir Jo‘raqulov', info: '7-A' }],
+    };
+    const passwordForm = $('#password-form');
+
+    function lockAdmin() {
+      passwordForm.hidden = false; passwordForm.reset();
+      $('#error').hidden = true; $('#panel-admin').hidden = true;
+    }
+    passwordForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const ok = $('#password').value === PASSWORD;
+      $('#error').hidden = ok;
+      if (ok) { passwordForm.hidden = true; $('#panel-admin').hidden = false; }
+    });
+
+    function setup(type) {
+      const form = document.getElementById(type + '-form');
+      const list = document.getElementById(type + '-list');
+      const submit = form.querySelector('[type="submit"]');
+      const cancel = form.querySelector('[type="reset"]');
+      let people = JSON.parse(localStorage.getItem(type)) || START[type];
+      let editing = null;
+      const save = () => localStorage.setItem(type, JSON.stringify(people));
+      const stopEditing = () => { editing = null; submit.textContent = 'Qo‘shish'; cancel.hidden = true; };
+      const button = (text, style, fn) => {
+        const b = document.createElement('button');
+        b.type = 'button'; b.className = 'btn btn-sm ' + style; b.textContent = text; b.addEventListener('click', fn);
+        return b;
+      };
+      function show() {
+        list.innerHTML = '';
+        people.forEach((p) => {
+          const r = document.createElement('div'); r.className = 'row';
+          const a = document.createElement('span'); a.textContent = p.name;
+          const b = document.createElement('span'); b.textContent = p.info;
+          const act = document.createElement('div'); act.className = 'row-actions';
+          act.append(
+            button('O‘zgartirish', 'btn-soft', () => {
+              editing = p; form.elements.name.value = p.name; form.elements.info.value = p.info;
+              submit.textContent = 'Saqlash'; cancel.hidden = false; form.elements.name.focus();
+            }),
+            button('O‘chirish', 'btn-danger', () => {
+              if (!confirm(p.name + ' o‘chirilsinmi?')) return;
+              people = people.filter((x) => x !== p);
+              if (editing === p) { form.reset(); stopEditing(); }
+              save(); show();
+            }));
+          r.append(a, b, act); list.append(r);
+        });
+        document.getElementById(type + '-count').textContent = people.length;
+      }
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const name = form.elements.name.value.trim(), info = form.elements.info.value.trim();
+        if (!name || !info) return;
+        if (editing) { editing.name = name; editing.info = info; } else people.push({ name, info });
+        save(); form.reset(); stopEditing(); show();
+      });
+      form.addEventListener('reset', stopEditing);
+      show();
+    }
+    setup('teachers'); setup('students');
+
+    // ============ Sahifalar orasida o'tish ============
+    const VIEWS = ['panel', 'jadval', 'baholar', 'xabarlar', 'admin'];
+    const LANDING_ANCHORS = ['haqida', 'imkoniyatlar', 'fikrlar', 'aloqa'];
+
+    function route() {
+      const page = location.hash.slice(1) || 'bosh';
+      const inApp = VIEWS.includes(page);
+      const isLogin = page === 'kirish';
+      const isLanding = !inApp && !isLogin;
+
+      $('#landing').hidden = !isLanding;
+      $('#login').hidden = !isLogin;
+      $('#app').hidden = !inApp;
+
+      if (inApp) {
+        VIEWS.forEach((v) => { document.getElementById(v).hidden = v !== page; });
+        $('#aside').hidden = page !== 'jadval';
+        $('#shell').classList.toggle('with-aside', page === 'jadval');
+        document.querySelectorAll('.sidebar .nav').forEach((a) =>
+          a.dataset.page === page ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
+        if (page !== 'admin') lockAdmin();
+        window.scrollTo(0, 0);
+      } else if (isLogin) {
+        window.scrollTo(0, 0);
+      } else if (LANDING_ANCHORS.includes(page)) {
+        document.getElementById(page).scrollIntoView();
+      } else {
+        window.scrollTo(0, 0);
+      }
+    }
+    window.addEventListener('hashchange', route);
+    route();
+
+    // Demo: parol tekshirilmaydi (haqiqiy kirish uchun server kerak)
+    $('#login-form').addEventListener('submit', (e) => { e.preventDefault(); e.target.reset(); location.hash = 'panel'; });
+  </script>
+</body>
+
+</html>
